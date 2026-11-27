@@ -17,7 +17,7 @@ public class OpenLive {
             System.out.println("WebRTC carregado com sucesso!");
 
             Peer peer = rtc.createPeer(PeerOptions.builder()
-                    .iceServer("stun:   stun.l.google.com:19302")
+                    .iceServer("stun:stun.l.google.com:19302")
                     .signaling(message -> System.out.println("Sinalização: " + message.toJson()))
                     .build());
 
